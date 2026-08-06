@@ -137,19 +137,21 @@ a:hover{
     background-color: black;
 }
 .cards{
+    text-align: center;
     height: 200px;
-    width: 100%;
+    width:100%;
     background-color:black;
     color: #ffd100;
     display: flex;
     flex-direction: row;
     gap: 100px;
-    padding-left: 380px;
+    /* padding-left: 380px; */
     padding-top: 50px;
 
 
 }
 .car{
+    padding-left: 100px;
     text-align: center;
 }
 .car span{
