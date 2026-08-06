@@ -1,0 +1,179 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.Main{
+    height: 800px;
+    width: 100%;
+        background: linear-gradient(rgba(0, 0, 0, 0.80),rgba(0, 0, 0, 0.80)),url(./assets/abu.jpg);
+        background-size: cover;
+    background-repeat: no-repeat;
+}
+.Guntur{
+    text-align: center;
+    height: 40px;
+    width: 300px;
+    color:gold;
+    margin-top: 90px;
+    background-color:transparent;
+    
+    margin-left: 500px;
+    /* padding-left: 80px; */
+    border-radius: 20px;
+    border: 1px solid gold;
+
+}
+.snaps{
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+}
+.snaps span{
+    color: #ffd100;
+}
+.Det{
+color: white;
+text-decoration:none;
+display: flex;
+height: 50px;
+width: 100%;
+ padding-top: 20px;
+justify-content: space-evenly;
+font-size: 1em;
+position: sticky;
+top:0;
+/* margin-top: 20px; */
+background-color:black;
+
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+
+.quote{
+    color: white;
+    margin-top: 90px;
+    text-align: center;
+    font-weight:initial;
+    font-size: 3em;
+    /* font-weight: 800; */
+}
+.para{
+    font-size: 1em;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.289);
+    background-color: transparent;
+}
+.ser{
+    color: rgba(255, 255, 255, 0.625);
+}
+.first{
+    background-color: rgba(255, 217, 0, 0.494);
+    color: white;
+    height: 50px;
+    width: 100px;
+}
+.second{
+    color: white;
+    height: 50px;
+    width: 120px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 217, 0, 0.744);
+}
+#book{
+    height: 30px;
+    width: 110px;
+    background-color: gold;
+    color: white;
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-left: 10px;
+}
+.for{
+    font-style: italic;
+    font-size: 1.5em;
+    color: gold;
+    padding-left: 60px;
+
+}
+a:hover{
+    color: yellow;
+    transform: scale(1.2);
+}
+.Shoot{
+    text-align: center;
+    height: 40px;
+    width: 200px;
+    background-color:transparent;
+    border-radius: 20px;
+    border: 1px solid gold;
+    
+    
+}
+.abu{
+    height: 30px;
+    width: 100px;
+    background-color: transparent;
+    border: 1px solid gold;
+    border-radius: 20px;
+    padding-left: 30px;
+    margin-left: 500px;
+}
+.ast{
+    height: 1100px;
+    width: 100%;
+   background-color: black;
+}
+.pins{
+    height: 1000px ;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 300px 200px 300px ;
+    grid-template-rows: 300px 200px 200px 200px 200px 200px;
+    gap: 8px;
+    padding-left: 150px;
+    text-align: center;
+    margin-left: 100px;
+    overflow: hidden;
+ }
+.box{
+    background-color: brown;
+    border-radius: 15px;
+    overflow: hidden;
+    
+}
+img{
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+}
+img:hover{
+    transform: scale(1.2);
+}
+.last{
+    background-color: black;
+    height: 400px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 70px;
+}
+.logos{
+    height: 200px;
+    width: 250px;
+    background-color: black;
+    margin-left: 20px;
+    padding-left: 20px;
+    color: white;
+    font-size: 1.2em;
+}
+.logos i{
+    color: green;
+    font-size: 30px;
+
+}
+

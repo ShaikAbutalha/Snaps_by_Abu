@@ -1,0 +1,224 @@
+*{ 
+        margin: 0;
+    padding:0;
+    box-sizing: content-box;
+}
+.Main{
+    height: 900px;
+    width: 100%;
+        background: linear-gradient(rgba(0, 0, 0, 0.80),rgba(0, 0, 0, 0.80)),url(./assets/wed1.jpg);
+        background-size: cover;
+    background-repeat: no-repeat;
+}
+.snaps{
+    font-size: 28px;
+    font-weight: 700;
+    color: white;
+}
+.snaps span{
+    color: #ffd100;
+}
+.Guntur{
+    text-align: center;
+    height: 40px;
+    width: 300px;
+    color:gold;
+    margin-top: 90px;
+    background-color:transparent;
+    
+    margin-left: 500px;
+    /* padding-left: 80px; */
+    border-radius: 20px;
+    border: 1px solid gold;
+
+}
+.Det{
+color: white;
+text-decoration:none;
+display: flex;
+height: 50px;
+width: 100%;
+ padding-top: 20px;
+justify-content: space-evenly;
+font-size: 1em;
+position: sticky;
+top:0;
+/* margin-top: 20px; */
+background-color:black;
+
+}
+a{
+    color: white;
+    text-decoration: none;
+    font-size: 1.2em;
+}
+
+
+.quote{
+    color: white;
+    margin-top: 90px;
+    text-align: center;
+    font-weight:initial;
+    font-size: 3em;
+    /* font-weight: 800; */
+}
+.ser{
+    color: rgba(255, 255, 255, 0.625);
+}
+.first{
+    background-color: rgba(255, 217, 0, 0.494);
+    color: white;
+    height: 50px;
+    width: 100px;
+}
+.second{
+    color: white;
+    height: 50px;
+    width: 120px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 217, 0, 0.744);
+}
+#book{
+    height: 30px;
+    width: 110px;
+    background-color: gold;
+    color: white;
+    border-radius: 10px;
+    padding-top: 10px;
+    padding-left: 10px;
+}
+.for{
+    font-style: italic;
+    font-size: 1.5em;
+    color: gold;
+    padding-left: 60px;
+
+}
+a:hover{
+    color: yellow;
+    transform: scale(1.2);
+}
+.Shoot{
+    text-align: center;
+    height: 40px;
+    width: 200px;
+    background-color:transparent;
+    border-radius: 20px;
+    border: 1px solid gold;
+    margin-left:550px;
+      padding-top: 20px;  
+    
+}
+.select{
+    height: 900px;
+    width: 100%;
+    background-color: black;
+}
+.head{
+    
+    height: 200px;
+    width: 100%;
+    background-color: black;
+    color: gold;
+    margin-left: 00px;
+    font-size: 1em;
+    padding-left: 30px;
+}
+h5{
+    font-size: 2em;
+}
+#kind{
+    font-size: 2em;
+    color: white;
+}
+.images{
+    height: 500px;
+    width: 100%;
+    background-color: blac;
+}
+.cards{
+ height: 250px;
+    width: 100%;
+    background-color:black;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+
+}
+.contain{
+    height: 150px;
+    width: 150px;
+    margin-left: 30px;
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+    /* overflow: hidden; */
+}
+img{
+    height: 100%;
+    width: 100%;
+    border-radius: 50%;
+}
+img:hover{
+    transform: scaleX(1.2);
+}
+/* h5:hover{
+    color: gold;
+} */
+.contain:hover{
+    color: gold;
+    
+}
+.disc{
+    height: 200px;
+    width: 100%;
+    background-color:black;
+    display: flex;
+    flex-direction: row;
+     gap: 50px;
+}
+.about{
+    color: white;
+    padding-top: 30px;
+    /* text-align: center; */
+    margin-left: 20px;
+    padding-left: 30px;
+}
+#work{
+    color: gold;
+}
+.slot{
+    margin-top: 20px;
+    height: 50px;
+    padding-left:10px;
+    text-align: center;
+    width: 150px;
+    color:white;
+    background-color: gold;
+    border-radius: 20px;
+}
+.slot:hover{
+    background-color: rgba(165, 42, 42, 0.437);
+}
+.last{
+    background-color: black;
+    height: 400px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 70px;
+}
+.logos{
+    height: 200px;
+    width: 250px;
+    background-color: black;
+    margin-left: 20px;
+    padding-left: 20px;
+    color: white;
+    font-size: 1.2em;
+}
+.logos i{
+    color: green;
+    font-size: 30px;
+
+}

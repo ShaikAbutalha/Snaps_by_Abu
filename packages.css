@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    height: 900px;
+    width: 100%;
+    background-color:black;
+    border: 1px solid rgba(255, 217, 0, 0.687);
+}
+.headings{
+    padding-top: 50px;
+ color: white;
+text-align: center;
+font-size:2em;
+}
+.divss{
+    display: flex;
+    flex-direction: row;
+    gap: 150px;
+    padding-left: 30px;
+}
+.silver{
+    text-align: center;
+    height: 530px;
+    width: 300px;
+    color: whitesmoke;
+    background-color: rgba(128, 128, 128, 0.134);
+    border: 1px solid white;
+    font-size: larger;
+}
+#sil{
+    font-weight: bolder;
+    font-size: 2em;
+}
+#gol{
+    font-weight: bolder;
+    font-size: 2em;
+}
+.gold{
+    text-align: center;
+    height: 530px;
+    width: 300px;
+    color: whitesmoke;
+    background-color: rgba(128, 128, 128, 0.134);
+    border: 1px solid gold;
+    font-size: larger;
+}
+#pal{
+    font-weight: bolder;
+    font-size: 2em;
+}
+.foot{
+    margin-left: 20px;
+    height: 130px;
+    width: 1000px;
+    background-color: rgba(128, 128, 128, 0.16);
+    border-radius: 10px;
+    border: 1px solid gold;
+  color: white;
+  padding-left: 20px;
+
+}
+#con{
+    color: rgba(255, 217, 0, 0.681);
+    font-size: 1em;
+
+}
+#b{
+    height: 30px;
+    width: 100px;
+    color: white;
+    background-color: transparent;
+    border: 1px solid rgba(255, 217, 0, 0.903);
+}
+.plan{
+     background-color:rgba(255, 217, 0, 0.776);
+     color: white;
+     height: 50px;
+     width: 200px;
+}
